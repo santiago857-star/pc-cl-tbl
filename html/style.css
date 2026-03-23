@@ -1,0 +1,72 @@
+
+body {
+    background-color: #dedede;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+}
+
+/* Contenedor base (MÓVIL) */
+div {
+    display: block;        /* 1 columna */
+    width: 100%;
+    margin: 10px auto;
+    padding: 5px;
+}
+
+/* Imágenes dentro de div */
+div img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: auto;
+}
+
+
+/* ========================= */
+/*  TABLET (772px) */
+/* ========================= */
+@media screen and (min-width: 772px) {
+
+    div {
+        display: inline-block;   
+        width: 45%;              
+        margin: 2%;
+        vertical-align: top;
+    }
+
+    div img {
+        max-height: 30vh;        
+        width: auto;
+    }
+}
+
+
+/* ========================= */
+/*  PANTALLA GRANDE (998px) */
+/* ========================= */
+@media screen and (min-width: 998px) {
+
+    div {
+        width: 30%;   
+    }
+}
